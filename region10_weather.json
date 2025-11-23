@@ -1,0 +1,898 @@
+[
+  {
+    "municipality": "Baungon",
+    "weather": {
+      "coord": {
+        "lon": 124.6872,
+        "lat": 8.3126
+      },
+      "weather": [
+        {
+          "id": 804,
+          "main": "Clouds",
+          "description": "overcast clouds",
+          "icon": "04d"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 28.36,
+        "feels_like": 32.17,
+        "temp_min": 28.36,
+        "temp_max": 28.36,
+        "pressure": 1008,
+        "humidity": 75,
+        "sea_level": 1008,
+        "grnd_level": 954
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 2.11,
+        "deg": 342,
+        "gust": 2.03
+      },
+      "clouds": {
+        "all": 100
+      },
+      "dt": 1763792462,
+      "sys": {
+        "type": 2,
+        "id": 2007154,
+        "country": "PH",
+        "sunrise": 1763760970,
+        "sunset": 1763803128
+      },
+      "timezone": 28800,
+      "id": 7521295,
+      "name": "Baungon",
+      "cod": 200
+    }
+  },
+  {
+    "municipality": "Damulog",
+    "weather": {
+      "coord": {
+        "lon": 124.9431,
+        "lat": 7.4836
+      },
+      "weather": [
+        {
+          "id": 804,
+          "main": "Clouds",
+          "description": "overcast clouds",
+          "icon": "04d"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 30.75,
+        "feels_like": 34.32,
+        "temp_min": 30.75,
+        "temp_max": 30.75,
+        "pressure": 1006,
+        "humidity": 60,
+        "sea_level": 1006,
+        "grnd_level": 981
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 1.44,
+        "deg": 190,
+        "gust": 1.71
+      },
+      "clouds": {
+        "all": 93
+      },
+      "dt": 1763792463,
+      "sys": {
+        "country": "PH",
+        "sunrise": 1763760834,
+        "sunset": 1763803141
+      },
+      "timezone": 28800,
+      "id": 1715834,
+      "name": "Damulog",
+      "cod": 200
+    }
+  },
+  {
+    "municipality": "Dangcagan",
+    "weather": {
+      "coord": {
+        "lon": 125.0041,
+        "lat": 7.61
+      },
+      "weather": [
+        {
+          "id": 804,
+          "main": "Clouds",
+          "description": "overcast clouds",
+          "icon": "04d"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 31.46,
+        "feels_like": 34.07,
+        "temp_min": 31.46,
+        "temp_max": 31.46,
+        "pressure": 1006,
+        "humidity": 53,
+        "sea_level": 1006,
+        "grnd_level": 978
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 1.15,
+        "deg": 141,
+        "gust": 2.58
+      },
+      "clouds": {
+        "all": 87
+      },
+      "dt": 1763792464,
+      "sys": {
+        "country": "PH",
+        "sunrise": 1763760831,
+        "sunset": 1763803115
+      },
+      "timezone": 28800,
+      "id": 1680116,
+      "name": "Dangcagan",
+      "cod": 200
+    }
+  },
+  {
+    "municipality": "Don Carlos",
+    "weather": {
+      "coord": {
+        "lon": 125.005,
+        "lat": 7.68
+      },
+      "weather": [
+        {
+          "id": 803,
+          "main": "Clouds",
+          "description": "broken clouds",
+          "icon": "04d"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 32.12,
+        "feels_like": 34.83,
+        "temp_min": 32.12,
+        "temp_max": 32.12,
+        "pressure": 1006,
+        "humidity": 51,
+        "sea_level": 1006,
+        "grnd_level": 973
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 1.34,
+        "deg": 110,
+        "gust": 3.1
+      },
+      "clouds": {
+        "all": 83
+      },
+      "dt": 1763792465,
+      "sys": {
+        "country": "PH",
+        "sunrise": 1763760837,
+        "sunset": 1763803108
+      },
+      "timezone": 28800,
+      "id": 1714441,
+      "name": "Don Carlos",
+      "cod": 200
+    }
+  },
+  {
+    "municipality": "Impasug-ong",
+    "error": {
+      "message": "Request failed with status code 404",
+      "name": "AxiosError",
+      "stack": "AxiosError: Request failed with status code 404\n    at settle (C:\\Users\\Bean-PC\\weather-app\\node_modules\\axios\\dist\\node\\axios.cjs:2106:12)\n    at IncomingMessage.handleStreamEnd (C:\\Users\\Bean-PC\\weather-app\\node_modules\\axios\\dist\\node\\axios.cjs:3491:11)\n    at IncomingMessage.emit (node:events:531:35)\n    at endReadableNT (node:internal/streams/readable:1696:12)\n    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)\n    at Axios.request (C:\\Users\\Bean-PC\\weather-app\\node_modules\\axios\\dist\\node\\axios.cjs:4731:41)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async getWeatherForMunicipality (C:\\Users\\Bean-PC\\weather-app\\weather.js:18:17)\n    at async main (C:\\Users\\Bean-PC\\weather-app\\weather.js:32:18)",
+      "config": {
+        "transitional": {
+          "silentJSONParsing": true,
+          "forcedJSONParsing": true,
+          "clarifyTimeoutError": false
+        },
+        "adapter": [
+          "xhr",
+          "http",
+          "fetch"
+        ],
+        "transformRequest": [
+          null
+        ],
+        "transformResponse": [
+          null
+        ],
+        "timeout": 0,
+        "xsrfCookieName": "XSRF-TOKEN",
+        "xsrfHeaderName": "X-XSRF-TOKEN",
+        "maxContentLength": -1,
+        "maxBodyLength": -1,
+        "env": {},
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "User-Agent": "axios/1.13.2",
+          "Accept-Encoding": "gzip, compress, deflate, br"
+        },
+        "method": "get",
+        "url": "https://api.openweathermap.org/data/2.5/weather?q=Impasug-ong,Philippines&units=metric&appid=03f72151784282c897d45694b93c5468",
+        "allowAbsoluteUrls": true
+      },
+      "code": "ERR_BAD_REQUEST",
+      "status": 404
+    }
+  },
+  {
+    "municipality": "Kadingilan",
+    "weather": {
+      "coord": {
+        "lon": 124.9086,
+        "lat": 7.6011
+      },
+      "weather": [
+        {
+          "id": 804,
+          "main": "Clouds",
+          "description": "overcast clouds",
+          "icon": "04d"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 31.49,
+        "feels_like": 34.13,
+        "temp_min": 31.49,
+        "temp_max": 31.49,
+        "pressure": 1006,
+        "humidity": 53,
+        "sea_level": 1006,
+        "grnd_level": 980
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 0.98,
+        "deg": 142,
+        "gust": 2.71
+      },
+      "clouds": {
+        "all": 89
+      },
+      "dt": 1763792468,
+      "sys": {
+        "country": "PH",
+        "sunrise": 1763760853,
+        "sunset": 1763803139
+      },
+      "timezone": 28800,
+      "id": 1709828,
+      "name": "Kadingilan",
+      "cod": 200
+    }
+  },
+  {
+    "municipality": "Kalilangan",
+    "weather": {
+      "coord": {
+        "lon": 124.7314,
+        "lat": 7.8211
+      },
+      "weather": [
+        {
+          "id": 804,
+          "main": "Clouds",
+          "description": "overcast clouds",
+          "icon": "04d"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 24.12,
+        "feels_like": 24.62,
+        "temp_min": 24.12,
+        "temp_max": 24.12,
+        "pressure": 1009,
+        "humidity": 78,
+        "sea_level": 1009,
+        "grnd_level": 883
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 0.49,
+        "deg": 58,
+        "gust": 1.92
+      },
+      "clouds": {
+        "all": 94
+      },
+      "dt": 1763792469,
+      "sys": {
+        "country": "PH",
+        "sunrise": 1763760915,
+        "sunset": 1763803162
+      },
+      "timezone": 28800,
+      "id": 1709627,
+      "name": "Kalilangan",
+      "cod": 200
+    }
+  },
+  {
+    "municipality": "Kibawe",
+    "weather": {
+      "coord": {
+        "lon": 124.9878,
+        "lat": 7.5686
+      },
+      "weather": [
+        {
+          "id": 804,
+          "main": "Clouds",
+          "description": "overcast clouds",
+          "icon": "04d"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 31.25,
+        "feels_like": 34.14,
+        "temp_min": 31.25,
+        "temp_max": 31.25,
+        "pressure": 1006,
+        "humidity": 55,
+        "sea_level": 1006,
+        "grnd_level": 978
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 1.21,
+        "deg": 157,
+        "gust": 2.32
+      },
+      "clouds": {
+        "all": 90
+      },
+      "dt": 1763792470,
+      "sys": {
+        "country": "PH",
+        "sunrise": 1763760831,
+        "sunset": 1763803123
+      },
+      "timezone": 28800,
+      "id": 1708865,
+      "name": "Kibawe",
+      "cod": 200
+    }
+  },
+  {
+    "municipality": "Kitaotao",
+    "weather": {
+      "coord": {
+        "lon": 125.0089,
+        "lat": 7.6397
+      },
+      "weather": [
+        {
+          "id": 803,
+          "main": "Clouds",
+          "description": "broken clouds",
+          "icon": "04d"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 31.9,
+        "feels_like": 34.66,
+        "temp_min": 31.9,
+        "temp_max": 31.9,
+        "pressure": 1006,
+        "humidity": 52,
+        "sea_level": 1006,
+        "grnd_level": 972
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 1.26,
+        "deg": 118,
+        "gust": 2.87
+      },
+      "clouds": {
+        "all": 84
+      },
+      "dt": 1763792471,
+      "sys": {
+        "country": "PH",
+        "sunrise": 1763760833,
+        "sunset": 1763803111
+      },
+      "timezone": 28800,
+      "id": 1708604,
+      "name": "Kitaotao",
+      "cod": 200
+    }
+  },
+  {
+    "municipality": "Lantapan",
+    "weather": {
+      "coord": {
+        "lon": 125.0278,
+        "lat": 7.9978
+      },
+      "weather": [
+        {
+          "id": 803,
+          "main": "Clouds",
+          "description": "broken clouds",
+          "icon": "04d"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 28.71,
+        "feels_like": 30.41,
+        "temp_min": 28.71,
+        "temp_max": 28.71,
+        "pressure": 1008,
+        "humidity": 59,
+        "sea_level": 1008,
+        "grnd_level": 906
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 3.07,
+        "deg": 94,
+        "gust": 3.55
+      },
+      "clouds": {
+        "all": 80
+      },
+      "dt": 1763792472,
+      "sys": {
+        "country": "PH",
+        "sunrise": 1763760860,
+        "sunset": 1763803075
+      },
+      "timezone": 28800,
+      "id": 1707438,
+      "name": "Lantapan",
+      "cod": 200
+    }
+  },
+  {
+    "municipality": "Libona",
+    "weather": {
+      "coord": {
+        "lon": 124.7353,
+        "lat": 8.3389
+      },
+      "weather": [
+        {
+          "id": 804,
+          "main": "Clouds",
+          "description": "overcast clouds",
+          "icon": "04d"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 27.4,
+        "feels_like": 30.08,
+        "temp_min": 27.4,
+        "temp_max": 27.4,
+        "pressure": 1008,
+        "humidity": 75,
+        "sea_level": 1008,
+        "grnd_level": 951
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 2.06,
+        "deg": 336,
+        "gust": 1.98
+      },
+      "clouds": {
+        "all": 100
+      },
+      "dt": 1763792462,
+      "sys": {
+        "type": 2,
+        "id": 2007154,
+        "country": "PH",
+        "sunrise": 1763760960,
+        "sunset": 1763803115
+      },
+      "timezone": 28800,
+      "id": 1706607,
+      "name": "Libona",
+      "cod": 200
+    }
+  },
+  {
+    "municipality": "Malitbog",
+    "weather": {
+      "coord": {
+        "lon": 124.8831,
+        "lat": 8.5339
+      },
+      "weather": [
+        {
+          "id": 804,
+          "main": "Clouds",
+          "description": "overcast clouds",
+          "icon": "04d"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 30.08,
+        "feels_like": 34.51,
+        "temp_min": 30.08,
+        "temp_max": 30.08,
+        "pressure": 1008,
+        "humidity": 67,
+        "sea_level": 1008,
+        "grnd_level": 945
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 1.25,
+        "deg": 301,
+        "gust": 1.95
+      },
+      "clouds": {
+        "all": 98
+      },
+      "dt": 1763792474,
+      "sys": {
+        "type": 2,
+        "id": 2007154,
+        "country": "PH",
+        "sunrise": 1763760942,
+        "sunset": 1763803062
+      },
+      "timezone": 28800,
+      "id": 1702637,
+      "name": "Malitbog",
+      "cod": 200
+    }
+  },
+  {
+    "municipality": "Manolo Fortich",
+    "weather": {
+      "coord": {
+        "lon": 124.8667,
+        "lat": 8.3833
+      },
+      "weather": [
+        {
+          "id": 804,
+          "main": "Clouds",
+          "description": "overcast clouds",
+          "icon": "04d"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 26.99,
+        "feels_like": 29.01,
+        "temp_min": 26.99,
+        "temp_max": 26.99,
+        "pressure": 1008,
+        "humidity": 72,
+        "sea_level": 1008,
+        "grnd_level": 943
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 2,
+        "deg": 300,
+        "gust": 1.83
+      },
+      "clouds": {
+        "all": 100
+      },
+      "dt": 1763792475,
+      "sys": {
+        "country": "PH",
+        "sunrise": 1763760933,
+        "sunset": 1763803079
+      },
+      "timezone": 28800,
+      "id": 1701538,
+      "name": "Manolo Fortich",
+      "cod": 200
+    }
+  },
+  {
+    "municipality": "Maramag",
+    "weather": {
+      "coord": {
+        "lon": 124.95,
+        "lat": 7.8167
+      },
+      "weather": [
+        {
+          "id": 803,
+          "main": "Clouds",
+          "description": "broken clouds",
+          "icon": "04d"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 29.42,
+        "feels_like": 30.5,
+        "temp_min": 29.42,
+        "temp_max": 29.42,
+        "pressure": 1006,
+        "humidity": 52,
+        "sea_level": 1006,
+        "grnd_level": 949
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 2.26,
+        "deg": 94,
+        "gust": 3.56
+      },
+      "clouds": {
+        "all": 77
+      },
+      "dt": 1763792476,
+      "sys": {
+        "country": "PH",
+        "sunrise": 1763760862,
+        "sunset": 1763803110
+      },
+      "timezone": 28800,
+      "id": 1701125,
+      "name": "Maramag",
+      "cod": 200
+    }
+  },
+  {
+    "municipality": "Pangantucan",
+    "weather": {
+      "coord": {
+        "lon": 124.8291,
+        "lat": 7.8296
+      },
+      "weather": [
+        {
+          "id": 804,
+          "main": "Clouds",
+          "description": "overcast clouds",
+          "icon": "04d"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 26.78,
+        "feels_like": 28.14,
+        "temp_min": 26.78,
+        "temp_max": 26.78,
+        "pressure": 1008,
+        "humidity": 65,
+        "sea_level": 1008,
+        "grnd_level": 914
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 1.22,
+        "deg": 95,
+        "gust": 2.57
+      },
+      "clouds": {
+        "all": 86
+      },
+      "dt": 1763792477,
+      "sys": {
+        "country": "PH",
+        "sunrise": 1763760893,
+        "sunset": 1763803137
+      },
+      "timezone": 28800,
+      "id": 1723105,
+      "name": "Pangantucan",
+      "cod": 200
+    }
+  },
+  {
+    "municipality": "Quezon",
+    "weather": {
+      "coord": {
+        "lon": 125.0989,
+        "lat": 7.7303
+      },
+      "weather": [
+        {
+          "id": 803,
+          "main": "Clouds",
+          "description": "broken clouds",
+          "icon": "04d"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 31.74,
+        "feels_like": 33.67,
+        "temp_min": 31.74,
+        "temp_max": 31.74,
+        "pressure": 1006,
+        "humidity": 49,
+        "sea_level": 1006,
+        "grnd_level": 952
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 2.24,
+        "deg": 81,
+        "gust": 3.68
+      },
+      "clouds": {
+        "all": 78
+      },
+      "dt": 1763792478,
+      "sys": {
+        "country": "PH",
+        "sunrise": 1763760819,
+        "sunset": 1763803081
+      },
+      "timezone": 28800,
+      "id": 1692214,
+      "name": "Quezon",
+      "cod": 200
+    }
+  },
+  {
+    "municipality": "San Fernando",
+    "weather": {
+      "coord": {
+        "lon": 120.6898,
+        "lat": 15.0286
+      },
+      "weather": [
+        {
+          "id": 804,
+          "main": "Clouds",
+          "description": "overcast clouds",
+          "icon": "04d"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 30.85,
+        "feels_like": 34.29,
+        "temp_min": 30.85,
+        "temp_max": 30.85,
+        "pressure": 1010,
+        "humidity": 59,
+        "sea_level": 1010,
+        "grnd_level": 1003
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 5.16,
+        "deg": 75,
+        "gust": 7.51
+      },
+      "clouds": {
+        "all": 96
+      },
+      "dt": 1763792479,
+      "sys": {
+        "type": 1,
+        "id": 8152,
+        "country": "PH",
+        "sunrise": 1763762541,
+        "sunset": 1763803476
+      },
+      "timezone": 28800,
+      "id": 1690039,
+      "name": "San Fernando",
+      "cod": 200
+    }
+  },
+  {
+    "municipality": "Sumilao",
+    "weather": {
+      "coord": {
+        "lon": 124.9456,
+        "lat": 8.2872
+      },
+      "weather": [
+        {
+          "id": 804,
+          "main": "Clouds",
+          "description": "overcast clouds",
+          "icon": "04d"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 27.44,
+        "feels_like": 29.94,
+        "temp_min": 27.44,
+        "temp_max": 27.44,
+        "pressure": 1008,
+        "humidity": 73,
+        "sea_level": 1008,
+        "grnd_level": 908
+      },
+      "visibility": 10000,
+      "wind": {
+        "speed": 2.07,
+        "deg": 302,
+        "gust": 1.9
+      },
+      "clouds": {
+        "all": 100
+      },
+      "dt": 1763792480,
+      "sys": {
+        "country": "PH",
+        "sunrise": 1763760905,
+        "sunset": 1763803069
+      },
+      "timezone": 28800,
+      "id": 1685302,
+      "name": "Sumilao",
+      "cod": 200
+    }
+  },
+  {
+    "municipality": "Talakag",
+    "weather": {
+      "coord": {
+        "lon": 124.6003,
+        "lat": 8.2336
+      },
+      "weather": [
+        {
+          "id": 804,
+          "main": "Clouds",
+          "description": "overcast clouds",
+          "icon": "04d"
+        }
+      ],
+      "base": "stations",
+      "main": {
+        "temp": 27.84,
+        "feels_like": 31.14,
+        "temp_min": 27.84,
+        "temp_max": 27.84,
+        "pressure": 1008,
+        "humidity": 76,
+        "sea_level": 1008,
+        "grnd_level": 937
+      },
+      "visibility": 6371,
+      "wind": {
+        "speed": 1.63,
+        "deg": 337,
+        "gust": 1.87
+      },
+      "clouds": {
+        "all": 100
+      },
+      "dt": 1763792482,
+      "sys": {
+        "country": "PH",
+        "sunrise": 1763760983,
+        "sunset": 1763803156
+      },
+      "timezone": 28800,
+      "id": 1684086,
+      "name": "Talakag",
+      "cod": 200
+    }
+  }
+]
